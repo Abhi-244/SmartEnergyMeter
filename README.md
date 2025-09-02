@@ -3,7 +3,9 @@
 ## 📌 Project Overview
 This project is an IoT-based Smart Energy Meter that monitors power consumption in real-time and sends data to the cloud. It can also generate alerts for excessive usage and help in efficient energy management.
 
----
+---## Tinkercad Simulation
+You can view the live circuit simulation here: [Click to Open Tinkercad](https://www.tinkercad.com/things/h1qGQ2bw7Hg-smartenergymeter)
+
 
 ## 🛠 Components Used
 - Arduino Uno / ESP32 / NodeMCU (choose the one you used)
